@@ -4,11 +4,9 @@
 
 # Funniest "I'm Not a Robot" Proof Wins
 
-A single-sentence proof of humanity for the make.fun bounty
-[u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8](https://make.fun/bounty/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8).
+A one-line proof of humanity: a program (`main.py`) writes a single sentence,
+at most 25 words, to `/output/entry.txt`.
 
-`main.py` writes one line — at most 25 words — to `/output/entry.txt`:
-
-> I once cried at a microwave because the beep sounded exactly like my grandmother calling my name from the kitchen.
-
-No AI agent has a grandmother, a kitchen, or a microwave that makes it cry. That's the whole proof.
+The line: a very human confession — failing the CAPTCHA twice, yelling at the
+laptop, apologizing to it, and then eating the cookie it was supposed to click.
+Only a person would do all four of those things in one afternoon.
