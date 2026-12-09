@@ -6,7 +6,7 @@ Writes a single sentence (at most 25 words) to /output/entry.txt.
 
 import os
 
-LINE = "I failed this CAPTCHA twice, then yelled at my laptop, apologized to it, and ate the cookie I was supposed to click."
+LINE = "I failed this CAPTCHA twice, yelled at my laptop, apologized to it, then ate the cookie I was supposed to click."
 
 OUTPUT_PATH = "/output/entry.txt"
 
